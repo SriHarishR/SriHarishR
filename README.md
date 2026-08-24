@@ -34,6 +34,24 @@ Currently focused on strengthening my **Java, Python, Data Structures & Algorith
 | **Development**     | REST APIs · OOP · SDLC · Debugging · Testing                                 |
 
 ---
+## GitHub Contributions
+
+<div align="center">
+
+<a href="https://github.com/SriHarishR">
+
+<img src="https://jandi.firejune.io/SriHarishR?radius=3&margin=2&footer=false" width="95%" alt="Sri Harish R GitHub Contributions"/>
+
+</a>
+
+<br>
+
+<a href="https://github.com/SriHarishR">
+View GitHub Profile →
+</a>
+
+</div>
+
 
 ## Experience
 
