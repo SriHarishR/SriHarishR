@@ -1,115 +1,151 @@
-#  Hi, I'm Sri Harish R
+<div align="center">
 
-### B.Tech Information Technology Student | Java & Python Developer | AI/ML Enthusiast
+# Sri Harish R
 
-🎓 **B.Tech Information Technology — Sethu Institute of Technology | 2023–2027**
+**B.Tech Information Technology Student · Software Developer · AI/ML Enthusiast**
 
-I'm an IT student passionate about **software development, web applications, and AI/ML**. I enjoy building practical applications, solving programming problems, and continuously improving my development skills.
+[![GitHub](https://img.shields.io/badge/GitHub-SriHarishR-181717?style=flat-square\&logo=github\&logoColor=white)](https://github.com/SriHarishR)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sri%20Harish%20R-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/sri-harish-r-125531299)
+[![Email](https://img.shields.io/badge/Email-sriharishoff%40gmail.com-D14836?style=flat-square\&logo=gmail\&logoColor=white)](mailto:sriharishoff@gmail.com)
 
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-
-</p>
-
-**Programming:** Java · Python · C++ · OOP · DSA
-**Web:** HTML · CSS · Bootstrap · Flask · REST APIs
-**AI/ML:** Machine Learning · Deep Learning · CNN · Computer Vision · YOLO
-**Database:** MySQL · SQL · SQLite
-**Tools:** Git · GitHub · VS Code · IntelliJ IDEA
+</div>
 
 ---
 
-## 💼 Experience
+## About
 
-### Python Project Intern — Cybernaut Edu Tech
+I'm a **B.Tech Information Technology student at Sethu Institute of Technology**, graduating in 2027, with a focus on **software development, Python, Java and AI/ML**.
 
-**Aug 2025 – Nov 2025**
+I enjoy turning ideas into practical applications, working with databases and APIs, and exploring computer vision and machine learning through real-world projects.
+
+Currently focused on strengthening my **Java, Python, Data Structures & Algorithms, web development and AI/ML** skills.
+
+---
+
+## Technical Skills
+
+| Area                | Technologies                                                                 |
+| ------------------- | ---------------------------------------------------------------------------- |
+| **Languages**       | Java · Python · C++                                                          |
+| **Web Development** | HTML · CSS · Bootstrap · Flask                                               |
+| **AI / ML**         | Machine Learning · Deep Learning · CNN · Computer Vision · YOLO · TensorFlow |
+| **Databases**       | MySQL · SQL · SQLite                                                         |
+| **Tools**           | Git · GitHub · VS Code · IntelliJ IDEA                                       |
+| **Development**     | REST APIs · OOP · SDLC · Debugging · Testing                                 |
+
+---
+
+## Experience
+
+<details>
+<summary><strong>Python Project Intern — Cybernaut Edu Tech</strong> · Aug 2025 – Nov 2025</summary>
+
+<br>
 
 * Developed Python applications and implemented new features.
-* Used **Git & GitHub** for version control and collaboration.
-* Participated in **SDLC and project implementation**.
+* Used Git and GitHub for version control and collaboration.
+* Participated in software development lifecycle activities and project implementation.
+
+</details>
 
 ---
 
-## 🚀 Featured Projects
+## Selected Projects
 
-### 🔐 Hybrid Surveillance System
+<details>
+<summary><strong>Hybrid Surveillance System</strong></summary>
 
-Python-based surveillance system for **automated monitoring and real-time event detection**.
+<br>
 
-`Python` `YOLO` `OpenCV` `Computer Vision`
+A Python-based surveillance system designed for automated monitoring and real-time surveillance event detection.
 
-### 🩺 Skin Disease Classifier
+**Technologies:** `Python` `YOLO` `OpenCV` `Computer Vision`
 
-Deep learning application for **skin disease classification from dermoscopic images** using the **HAM10000 dataset**.
+**Focus:** Automated monitoring · Real-time event detection · Object detection
 
-`Python` `TensorFlow` `CNN` `Machine Learning`
+</details>
 
-### 🚦 Smart Traffic Violation Logger
+<details>
+<summary><strong>Skin Disease Classifier</strong></summary>
 
-Flask-based application for **traffic violation logging, vehicle tracking, fine management, QR integration, and database records**.
+<br>
 
-`Python` `Flask` `SQLite` `HTML` `CSS`
+A deep learning application for classifying skin diseases from dermoscopic images using the **HAM10000 dataset**.
+
+**Technologies:** `Python` `TensorFlow` `CNN` `Machine Learning`
+
+**Focus:** Image classification · Deep learning · Medical image analysis
+
+</details>
+
+<details>
+<summary><strong>Smart Traffic Violation Logger</strong></summary>
+
+<br>
+
+A Flask-based application for managing traffic violations with vehicle tracking, fine management, QR-code integration and database records.
+
+**Technologies:** `Python` `Flask` `SQLite` `HTML` `CSS`
+
+**Focus:** Traffic violation management · Vehicle tracking · Fine management · QR integration
+
+</details>
 
 ---
 
-## 📜 Certifications
+## Certifications
 
-* 🏆 **Tech Trio Program** — Cybernaut Edu Tech Ltd *(2024)*
-* 📘 **Social Network** — NPTEL SWAYAM *(2025)*
-* 🔐 **Privacy and Security in Online Social Media** — NPTEL SWAYAM *(2025)*
+<details>
+<summary><strong>View Certifications</strong></summary>
+
+<br>
+
+| Certification                               | Organization           | Period              |
+| ------------------------------------------- | ---------------------- | ------------------- |
+| Tech Trio Program                           | Cybernaut Edu Tech Ltd | Jul 2024 – Sep 2024 |
+| Social Network                              | NPTEL SWAYAM           | Jan 2025 – Apr 2025 |
+| Privacy and Security in Online Social Media | NPTEL SWAYAM           | Jul 2025 – Oct 2025 |
+
+</details>
 
 ---
 
-## 🎯 Currently Learning
+## Currently Working On
 
-`Java` `Data Structures & Algorithms` `Python` `AI/ML` `Web Development` `SQL`
-
-> 🚀 **Building practical solutions, learning continuously, and coding with purpose.**
+```text
+Java & Object-Oriented Programming
+Data Structures & Algorithms
+Python Development
+Web Application Development
+Machine Learning & Deep Learning
+SQL & Database Programming
+Problem Solving
+```
 
 ---
 
-## 🤝 Let's Connect
+## Development Philosophy
 
-<p align="center">
+> Build practical solutions.
+> Learn by building.
+> Keep improving.
 
-<a href="https://github.com/SriHarishR">
-<img src="https://img.shields.io/badge/GitHub-SriHarishR-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+---
 
-<a href="https://www.linkedin.com/in/sri-harish-r-125531299">
-<img src="https://img.shields.io/badge/LinkedIn-Sri%20Harish%20R-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:sriharishoff@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
+## Connect
 
 <div align="center">
 
-⭐ **Thanks for visiting my profile!**
+[![GitHub](https://img.shields.io/badge/GitHub-SriHarishR-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/SriHarishR)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sri%20Harish%20R-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/sri-harish-r-125531299)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:sriharishoff@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+**Thanks for visiting my profile.**
 
 </div>
