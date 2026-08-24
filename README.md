@@ -40,7 +40,7 @@ Currently focused on strengthening my **Java, Python, Data Structures & Algorith
 
 <a href="https://github.com/SriHarishR">
 
-<img src="https://jandi.firejune.io/SriHarishR?radius=3&margin=2&footer=false" width="95%" alt="Sri Harish R GitHub Contributions"/>
+<img src="https://github.pumbas.net/api/contributions/SriHarishR" alt="Sri Harish R GitHub Contributions" width="95%"/>
 
 </a>
 
@@ -51,6 +51,7 @@ View GitHub Profile →
 </a>
 
 </div>
+
 
 
 ## Experience
