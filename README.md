@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Sri Harish R
+#  Hi, I'm Sri Harish R
 
 ### B.Tech Information Technology Student | Java & Python Developer | AI/ML Enthusiast
 
