@@ -342,7 +342,7 @@ Development Tools
 <img src="https://img.shields.io/badge/GitHub-SriHarishR-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/sri-harish-r-125531299">
 <img src="https://img.shields.io/badge/LinkedIn-Sri%20Harish%20R-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
